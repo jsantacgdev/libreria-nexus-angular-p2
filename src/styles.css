@@ -1,0 +1,228 @@
+:root{
+  --brand:#4f46e5;
+  --brand-2:#06b6d4;
+  --bg:#0b1020;
+  --surface:#131a33;
+  --text:#e5e7eb;
+  --muted:#94a3b8;
+  --accent:#22c55e;
+}
+*{
+  box-sizing:border-box
+}
+
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  background: linear-gradient(180deg, var(--bg), #0f172a);
+  color:var(--text);
+}
+.row{
+  display:flex;
+  gap:14px; 
+}
+
+img{
+  max-width: 100%;
+  height: auto; 
+}
+
+.container{
+  max-width:1200px;
+  margin:0 auto;
+  padding:16px
+}
+
+.grid{
+  display:grid;
+  gap:16px
+}
+
+.grid-2{
+  grid-template-columns:repeat(2,minmax(0,1fr))
+}
+
+.grid-3{
+  grid-template-columns:repeat(3,minmax(0,1fr))
+}
+
+.card{
+  background:radial-gradient(200px 200px at 100% 0%, rgba(79,70,229,.25), transparent 50%),
+             linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:16px;
+  padding:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+button{
+  border:none;
+  border-radius:12px;
+  padding:10px 14px;
+  cursor:pointer;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:white;
+  font-weight:600;
+  transition:transform .05s ease;
+}
+
+button:active{
+  transform:translateY(1px)
+}
+
+input,select{
+  width:100%;
+  padding:10px;
+  margin-top:8px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,.1);
+  background:#0b132a;color:var(--text)
+}
+
+a{
+  color:#c7d2fe;text-decoration:none
+}
+
+nav a.active {
+  color: var(--brand-2);         /* Usa el azul claro para contraste */
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #4f46e5 0%, #06b6d4 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 2px 12px #06b6d430;
+  transition: color 0.2s, text-shadow 0.3s;
+}
+
+.badge{
+  display:inline-block;
+  padding:2px 8px;
+  border-radius:999px;
+  background:#0b132a;
+  border:1px solid rgba(255,255,255,.1);
+  color:#a5b4fc
+}
+
+.footer{
+  opacity:.85
+}
+
+.book-grid .book-card{
+  height: 220px; 
+  display: flex;
+}
+
+.book-card .meta{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.book-card .actions{
+  margin-top: auto; 
+}
+
+.caf-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(30,41,59,0.9);
+    border: 1px solid rgba(148,163,184,0.4);
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    user-select: none;
+  }
+
+  .caf-option:hover {
+    border-color: #4f46e5;
+    box-shadow: 0 4px 10px rgba(15,23,42,0.4);
+    transform: translateY(-1px);
+  }
+
+  .caf-checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .caf-checkmark {
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    border: 2px solid #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+  }
+
+  .caf-checkmark::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: linear-gradient(135deg,#4f46e5,#06b6d4);
+    transform: scale(0);
+    transition: transform 0.2s ease;
+  }
+
+  .caf-checkbox:checked + .caf-checkmark {
+    border-color: transparent;
+    background: rgba(15,23,42,1);
+    box-shadow: 0 0 0 2px rgba(79,70,229,0.6);
+  }
+
+  .caf-checkbox:checked + .caf-checkmark::after {
+    transform: scale(1);
+  }
+
+  .caf-info {
+    font-size: 14px;
+    color: #e2e8f0;
+    font-weight: 500;
+  }
+
+@media (max-width: 1024px){
+  .grid-3{
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  }
+}
+
+@media (max-width: 640px){
+  .grid-2, .grid-3{
+    grid-template-columns: 1fr; 
+  }
+
+  .site-nav{
+    flex-wrap: wrap; gap: 8px; 
+  }
+
+  .row{
+    flex-direction: column !important;
+    align-items: flex-start !important; 
+  }
+
+  .book-card img{
+    width: 100% !important;
+    height: auto !important; 
+  }
+
+  .cart-row{
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important; 
+  }
+
+  .price{
+    width: auto !important;
+    text-align: left !important;
+    margin-top: 8px; 
+  }
+
+  .book-grid .book-card{
+    height: auto; 
+  }
+}

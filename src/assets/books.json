@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "category": "Programación",
+    "price": 34.95,
+    "cover": "assets/covers/clean-code.jpg",
+    "stock": 5
+  },
+  {
+    "id": 2,
+    "title": "You Don't Know JS Yet",
+    "author": "Kyle Simpson",
+    "year": 2020,
+    "category": "Programación",
+    "price": 29.9,
+    "cover": "assets/covers/ydkjs.jpg",
+    "stock": 2
+  },
+  {
+    "id": 3,
+    "title": "El Quijote",
+    "author": "Miguel de Cervantes",
+    "year": 1605,
+    "category": "Literatura",
+    "price": 19.95,
+    "cover": "assets/covers/quijote.jpg",
+    "stock": 7
+  },
+  {
+    "id": 4,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "year": 2011,
+    "category": "Historia",
+    "price": 24.0,
+    "cover": "assets/covers/sapiens.jpg",
+    "stock": 4
+  },
+  {
+    "id": 5,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "year": 2018,
+    "category": "Autoayuda",
+    "price": 21.5,
+    "cover": "assets/covers/atomic-habits.jpg",
+    "stock": 3
+  },
+  {
+    "id": 6,
+    "title": "Angular para profesionales",
+    "author": "Adam Freeman",
+    "year": 2022,
+    "category": "Programación",
+    "price": 39.0,
+    "cover": "assets/covers/angular-pro.jpg",
+    "stock": 8
+  }
+]
